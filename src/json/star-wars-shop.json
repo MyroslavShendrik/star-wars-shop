@@ -243,6 +243,7 @@
     "id": "009",
     "type": "merch",
     "category": "Одяг та сувеніри",
+     "wikipedia":"https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic",
     "image": {
       "real": "https://lh3.googleusercontent.com/pw/AP1GczMa2XsQRWPKWsHdRszVao2ZNidJn2spzcOwcYLvFjj53EMSaQvlfukOpqnzKN7-2ps5zzkLT8nKY7jiC5J7JPhew_bHVIM51e9tfLc3ou5qWXdUC8_lfCJ9aNZL9GyLPWjHD6hAGYFcb6ohNhymwiw=w447-h447-s-no-gm?authuser=0",
       "toy": "https://lh3.googleusercontent.com/pw/AP1GczNKmzrWyaxCr8vK-H7ekd5s72WmPztxjpugqpgISoq3vgprutnAVg20XbQNNrxEzVG1j6Oeh0_B0yysbIRP4ijFDVbMMd5wpAeBiqohchA31_1zywg73zsWH9gl0rKFY_8dIhUZf-La6fc4_oGMJYU=w541-h567-s-no-gm?authuser=0",
@@ -273,14 +274,15 @@
     "id": "010",
     "type": "merch",
     "category": "Одяг та сувеніри",
+     "wikipedia":"https://starwars.fandom.com/wiki/Jedi_apparel",
     "image": {
-      "real": "/images/jedi-real.jpg",
-      "product": "/images/jedi-robe.jpg",
+      "real": "https://lh3.googleusercontent.com/pw/AP1GczMbzsFYuEIcddOZjoAeKDG9Ts-lw80U1jGLW6QneDiV5NJig_30FPuib-6h1nDKZiFggcu2tD7UnU7IMkJ_VOQTQhcK9DuIKcC6RBUyEv73n2gUWGikDnC_g23COmm0603kVFEYG16KcJvIhiMny28=w389-h666-s-no-gm?authuser=0",
+      "toy": "https://lh3.googleusercontent.com/pw/AP1GczOMB1zczh4pp2wg_vqiKvGP3ys-xbv8eWNrW5ee5u1QaeI7C6JPnTAww6jdPEJGkWR1tQMYcnqSR-m8ztdN3N-VwRzewjsZU26kJwpgiWxEAsh4-6NNO2r-w7U6fCdoKuTmLmhCI-6lgeGHrWb-dKg=w316-h632-s-no-gm?authuser=0",
       "additional": [
-        "/images/jedi-robe-detail.jpg",
-        "/images/jedi-robe-detail.jpg",
-        "/images/jedi-robe-detail.jpg",
-        "/images/jedi-robe-detail.jpg"
+        "/star-wars-shop/images/jedi-robe-detail-1.jpg",
+        "/star-wars-shop/images/jedi-robe-detail-2.jpg",
+        "/star-wars-shop/images/jedi-robe-detail-3.jpg",
+        "/star-wars-shop/images/jedi-robe-detail-4.jpg"
       ]
     },
     "name": "Jedi Robe",
@@ -300,13 +302,13 @@
     "type": "merch",
     "category": "Одяг та сувеніри",
     "image": {
-      "real": "/images/star-wars-logo.jpg",
-      "product": "/images/star-wars-tshirt.jpg",
+      "real": "https://lh3.googleusercontent.com/pw/AP1GczPEIvrt-Gf-kRIpgYAtmw82ijMtx8fyw2gckOa-g12-ivmQqJ9l1JNG1VkVGyWjA0UXe4ZavQMO67iU1zIRhkpDaNJ9QXEgeppTdl8KTL83E3D_VuwXIPOAfH_VWwKKWC6zkQ6WOpW1iqeTJNujBhE=w387-h516-s-no-gm?authuser=0",
+      "toy": "https://lh3.googleusercontent.com/pw/AP1GczMc1lrwqKeQ_7bf9325jz628ZPeFVZJSAZnlrIUQwDXGy9dLah5XZ2bscWH3ir06MxBmVFt9qP14l7FrUhEBTxjAWHi-KcbWakY7BD7rOMHqXWLnBkvgMWAaDlv9X-bg_mV_wjaYpQwvh6P6xwm2mQ=w387-h516-s-no-gm?authuser=0",
       "additional": [
-        "/images/star-wars-tshirt-detail.jpg",
-        "/images/star-wars-tshirt-detail.jpg",
-        "/images/star-wars-tshirt-detail.jpg",
-        "/images/star-wars-tshirt-detail.jpg"
+        "/star-wars-shop/images/star-wars-tshirt-detail-1.jpg",
+        "/star-wars-shop/images/star-wars-tshirt-detail-2.jpg",
+        "/star-wars-shop/images/star-wars-tshirt-detail-3.jpg",
+        "/star-wars-shop/images/star-wars-tshirt-detail-4.jpg"
       ]
     },
     "name": "Star Wars T-Shirt",
@@ -330,13 +332,13 @@
     "type": "ticket",
     "category": "Квитки та події",
     "image": {
-      "real": "/images/galaxys-edge-real.jpg",
-      "product": "/images/galaxys-edge.jpg",
+      "real": "https://lh3.googleusercontent.com/pw/AP1GczOeAT2cqoXkS3bBS8p-NNVpIJctKaWTVq7aTMEsXI6pYnxkNug67ivF1AOwwR2o2rIqW5Ta467SeMdGGRTD8WDdU7wXOUxREXnH6KKmUNyLq1HLRINmrZlMfZ1HE9swlVHm3Sm_Gl3-6pkSEMvt40U=w611-h502-s-no-gm?authuser=0",
+      "toy": "https://lh3.googleusercontent.com/pw/AP1GczOp5jT5JU7RtrK6z0D2lLkY4hHt2N6nfXDKNzlMs3zDkrTZRDLNOloh2215dknh4Rz-oarJm4mbVOUAorQd4zK8iYT8JczlHTALsRqR2e_ejIZ9jkUHGiy2QeYRsqMnGEgT2Y2KRs1DDe0P1Okb3nA=w599-h333-s-no-gm?authuser=0",
       "additional": [
-        "/images/galaxys-edge-detail.jpg",
-        "/images/galaxys-edge-detail.jpg",
-        "/images/galaxys-edge-detail.jpg",
-        "/images/galaxys-edge-detail.jpg"
+        "/star-wars-shop/images/galaxys-edge-detail-1.jpg",
+        "/star-wars-shop/images/galaxys-edge-detail-2.jpg",
+        "/star-wars-shop/images/galaxys-edge-detail-3.jpg",
+        "/star-wars-shop/images/galaxys-edge-detail-4.jpg"
       ]
     },
     "name": "Star Wars: Galaxy's Edge",
@@ -360,13 +362,13 @@
     "type": "ticket",
     "category": "Квитки та події",
     "image": {
-      "real": "/images/star-wars-event-real.jpg",
-      "product": "/images/star-wars-night.jpg",
+      "real": "https://lh3.googleusercontent.com/pw/AP1GczPRo1-oBBdU8qr9Ze77aoxb3lEBgxu1hD2xjEIhWSlDbcegOD2sD2yinN7qrw4vh7SBdN0F6R5WM6GZNN9dfvduGWaHJQzt6nfmJfDa9YvdcqKLSLNF0l_JHO2kRtPtc-d-BFS87owr7-W7cUgNi2w=w300-h300-s-no-gm?authuser=0",
+      "toy": "https://lh3.googleusercontent.com/pw/AP1GczORUOdaUEqng7B663Wal3ktU3mLmcUOq-SNv-CfqpaceSlUU3_IX5GQIWqQYNkmCqxtcaIftqgCSOsLQRujOaDrF24xQw3bexrqWroBuddw9nYhI3OuIvN-zFfsSvl4cZwP-Glaxzf25toURNm3OuI=w399-h501-s-no-gm?authuser=0",
       "additional": [
-        "/images/star-wars-night-detail.jpg",
-        "/images/star-wars-night-detail.jpg",
-        "/images/star-wars-night-detail.jpg",
-        "/images/star-wars-night-detail.jpg"
+        "/star-wars-shop/images/star-wars-night-detail-1.jpg",
+        "/star-wars-shop/images/star-wars-night-detail-2.jpg",
+        "/star-wars-shop/images/star-wars-night-detail-3.jpg",
+        "/star-wars-shop/images/star-wars-night-detail-4.jpg"
       ]
     },
     "name": "Star Wars Night",
