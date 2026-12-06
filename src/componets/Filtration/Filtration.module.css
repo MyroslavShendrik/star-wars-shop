@@ -1,0 +1,32 @@
+
+.filterBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  margin: 20px auto;
+}
+
+.button {
+  padding: 12px 24px;
+  border: 2px solid #d6b45c;
+  border-radius: 8px;
+  background-color: #1c1c1c;
+  color: #ffe81f;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 250ms ease;
+}
+
+.button:hover {
+  background-color: #ffe81f;
+  color: #1c1c1c;
+  transform: translateY(-3px);
+}
+
+.button:active {
+  transform: scale(0.96);
+}

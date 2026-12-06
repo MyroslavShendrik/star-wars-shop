@@ -3,7 +3,7 @@ import { BrowserRouter } from "react-router-dom";
 import { createRoot } from 'react-dom/client'
 import { theme } from "@/constants";
 import { ThemeProvider } from "@/componets/ThemeProvider/ThemeProvider.jsx";
-import App from '@/componets/App/App.jsx'
+import {App} from '@/componets/App/App.jsx'
 
 //todo: var.1  Підключення Normalize (npm i normalize.css)
 // import 'normalize.css';  //! var.1 підключення тільки Normalize
