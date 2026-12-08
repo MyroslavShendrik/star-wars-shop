@@ -2,31 +2,31 @@
 .filterBox {
   display: flex;
   justify-content: center;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 15px;
-  padding: 20px;
-  margin: 20px auto;
+  gap: 12px;
+  margin-bottom: 30px;
 }
 
 .button {
-  padding: 12px 24px;
-  border: 2px solid #d6b45c;
+  padding: 12px 20px;
+  border: 2px solid #333;
   border-radius: 8px;
-  background-color: #1c1c1c;
-  color: #ffe81f;
+  background-color: #222;
+  color: white;
   font-size: 16px;
-  font-weight: 600;
   cursor: pointer;
-  transition: all 250ms ease;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
 }
 
 .button:hover {
-  background-color: #ffe81f;
-  color: #1c1c1c;
-  transform: translateY(-3px);
+  transform: translateY(-2px);
+  background-color: #444;
 }
 
-.button:active {
-  transform: scale(0.96);
+.active {
+  background-color: #ffe81f;
+  color: #111;
+  border-color: #ffe81f;
+  font-weight: bold;
 }
+

@@ -1,3 +1,10 @@
+
+.section {
+  padding: 30px;
+  border-radius: 12px;
+  transition: background-color 0.3s ease;
+}
+
 .title {
   display: flex;
   align-items: center;
@@ -8,6 +15,7 @@
   text-align: center;
   color: var(--colors-font-mainTitle);
 }
+
 .icon {
   flex-shrink: 0;
   color: var(--colors-icon-title);

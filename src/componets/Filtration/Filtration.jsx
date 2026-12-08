@@ -7,26 +7,42 @@ export function Filtration({
   onBookFiltration,
   onMerchFiltration,
   onTicketFiltration,
+  activeFilter,
 }) {
   return (
     <div className={css.filterBox}>
-      <button className={css.button} onClick={onAllFiltration}>
+      <button
+        className={`${css.button} ${activeFilter === "all" ? css.active : ""}`}
+        onClick={onAllFiltration}
+      >
         Всі товари
       </button>
 
-      <button className={css.button} onClick={onToyFiltration}>
+      <button
+        className={`${css.button} ${activeFilter === "toy" ? css.active : ""}`}
+        onClick={onToyFiltration}
+      >
         Іграшки
       </button>
 
-      <button className={css.button} onClick={onBookFiltration}>
+      <button
+        className={`${css.button} ${activeFilter === "book" ? css.active : ""}`}
+        onClick={onBookFiltration}
+      >
         Книги та комікси
       </button>
 
-      <button className={css.button} onClick={onMerchFiltration}>
+      <button
+        className={`${css.button} ${activeFilter === "merch" ? css.active : ""}`}
+        onClick={onMerchFiltration}
+      >
         Одяг та сувеніри
       </button>
 
-      <button className={css.button} onClick={onTicketFiltration}>
+      <button
+        className={`${css.button} ${activeFilter === "ticket" ? css.active : ""}`}
+        onClick={onTicketFiltration}
+      >
         Квитки та події
       </button>
     </div>
