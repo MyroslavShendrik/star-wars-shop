@@ -1,0 +1,14 @@
+/* Додати в кінець CardItem.module.css */
+.imageButton {
+  display: block;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.imageButton img {
+  display: block;
+  max-width: 100%;
+}
